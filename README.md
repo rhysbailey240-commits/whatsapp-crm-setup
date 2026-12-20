@@ -55,3 +55,6 @@ WhatsApp 客服系统部署服务：帮商家把 WhatsApp 客服搬进一个团�
 <a href="https://thedevtoolsindex.com/product/whatsapp-crm-shared-inbox-setup?ref=badge" rel="dofollow">TheDevToolsIndex</a>
 
 
+
+<a href="https://theaitoolsdir.com/product/whatsapp-crm-shared-inbox-setup?ref=badge" rel="dofollow"><img src="https://theaitoolsdir.com/badge/whatsapp-crm-shared-inbox-setup.svg" alt="Featured on TheAIToolsDir" width="182" height="46"></a>
+
