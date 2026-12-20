@@ -15,3 +15,5 @@
 
 <a href="https://showmebest.ai">ShowMeBestAI</a>
 <a href="https://ai-findr.com/">AI Findr Tools Directory</a>
+<a href="https://claw.mobile/listed?ref=20391e1e9e"><img src="https://claw.mobile/badges/listed-light.svg" alt="Listed on claw.mobile" width="168" height="44"></a>
+
