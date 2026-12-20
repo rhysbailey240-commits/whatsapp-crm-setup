@@ -35,3 +35,8 @@ WhatsApp 客服系统部署服务：帮商家把 WhatsApp 客服搬进一个团�
 - 邮箱：[chilaideai521@muse.ai](mailto:chilaideai521@muse.ai)
 
 有部署需求或想先看看演示，欢迎邮件联系。
+
+<a href="https://thesaasdir.com/product/whatsapp-crm-shared-inbox-setup?ref=badge" rel="dofollow">TheSaaSDir</a>
+<a href="https://saaslineup.com/product/whatsapp-crm-shared-inbox-setup?ref=badge" rel="dofollow">SaaSLineup</a>
+
+
