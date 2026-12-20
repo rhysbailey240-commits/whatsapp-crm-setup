@@ -1,3 +1,5 @@
+WhatsApp CRM shared inbox setup | WhatsApp多客服共享收件箱部署 | 产品发布片 功能演示动画
+
 # WhatsApp CRM Shared Inbox Setup
 
 WhatsApp 客服系统部署服务：帮商家把 WhatsApp 客服搬进一个团队共享收件箱，统一接待、统一跟进，不再靠一部手机轮流回消息。
