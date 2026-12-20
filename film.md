@@ -20,3 +20,4 @@
 
 <a href="https://aidreamhub.com" target="_blank" rel="noopener"><img src="https://aidreamhub.com/api/badge" alt="Featured on AI Dreamhub" width="200" height="54" /></a>
 
+<a class="hypestar-badge hypestar-badge--auto" data-hypestar-theme="auto" href="https://hypestar.org/?utm_source=supporter_badge&utm_medium=referral&utm_campaign=hype_star_badge" target="_blank" rel="noopener nofollow"><img class="hypestar-badge__image" src="https://hypestar.org/badges/support-hype-star-auto-v2.svg" alt="Verified" width="140" height="24" loading="lazy" decoding="async"></a>
