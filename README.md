@@ -24,7 +24,7 @@ WhatsApp 客服系统部署服务：帮商家把 WhatsApp 客服搬进一个团�
 
 ## 演示
 
-- 演示站：https://bca92ecdf8a4d4.app.lhr.life/login
+- 演示站：https://264e2166b04068.app.lhr.life/login
 - 演示账号：`demo@wacrm-demo.example`
 - 演示密码：`Demo123456!`
 
