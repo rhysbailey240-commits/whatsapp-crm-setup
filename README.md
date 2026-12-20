@@ -45,3 +45,8 @@ WhatsApp 客服系统部署服务：帮商家把 WhatsApp 客服搬进一个团�
     <img class="hypestar-badge__image" src="https://hypestar.org/badges/support-hype-star-auto-v2.svg" alt="Verified" width="140" height="24" loading="lazy" decoding="async">
   </a>
 <a href="https://toolindex.net/?ref=badge" rel="nofollow">Tool Index</a>
+
+<a href="https://indielineup.com/product/whatsapp-crm-shared-inbox-setup?ref=badge" rel="dofollow">IndieLineup</a>
+<a href="https://thedevtoolsdir.com/product/whatsapp-crm-shared-inbox-setup?ref=badge" rel="dofollow">TheDevToolsDir</a>
+
+
