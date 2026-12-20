@@ -11,3 +11,5 @@
 
 <a href="https://theaitoolsdir.com/product/product-launch-film-service?ref=badge" rel="dofollow">TheAIToolsDir</a>
 <a href="https://themicrosaasdir.com/product/product-launch-film-service?ref=badge" rel="dofollow">TheMicroSaaSDir</a>
+<a href="https://www.aitoolzdir.com" target="_blank">AI Toolz Dir</a>
+
