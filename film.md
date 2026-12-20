@@ -17,3 +17,6 @@
 <a href="https://ai-findr.com/">AI Findr Tools Directory</a>
 <a href="https://claw.mobile/listed?ref=20391e1e9e"><img src="https://claw.mobile/badges/listed-light.svg" alt="Listed on claw.mobile" width="168" height="44"></a>
 
+
+<a href="https://aidreamhub.com" target="_blank" rel="noopener"><img src="https://aidreamhub.com/api/badge" alt="Featured on AI Dreamhub" width="200" height="54" /></a>
+
