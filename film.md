@@ -8,3 +8,6 @@
 
 流程：发产品资料和卖点 → 出脚本确认 → 出片 → 修改 → 交付 MP4 + 源文件。
 不承诺播放量和销量。联系：chilaideai521@muse.ai
+
+<a href="https://theaitoolsdir.com/product/product-launch-film-service?ref=badge" rel="dofollow">TheAIToolsDir</a>
+<a href="https://themicrosaasdir.com/product/product-launch-film-service?ref=badge" rel="dofollow">TheMicroSaaSDir</a>
