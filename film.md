@@ -30,3 +30,6 @@
 <a href="https://indielineup.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://indielineup.com/badge/product-launch-film-service.svg" alt="Featured on IndieLineup" width="182" height="46"></a>
 
 <a href="https://thedevtoolsdir.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://thedevtoolsdir.com/badge/product-launch-film-service.svg" alt="Featured on TheDevToolsDir" width="182" height="46"></a>
+
+<a href="https://thedevtoolslist.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://thedevtoolslist.com/badge/product-launch-film-service.svg" alt="Featured on TheDevToolsList" width="182" height="46"></a>
+
