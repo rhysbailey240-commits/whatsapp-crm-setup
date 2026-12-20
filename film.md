@@ -24,3 +24,5 @@
 
 <a href="https://thesaasdir.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/product-launch-film-service.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a>
 
+
+<a href="https://saaslineup.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://saaslineup.com/badge/product-launch-film-service.svg" alt="Featured on SaaSLineup" width="182" height="46"></a>
