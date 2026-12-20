@@ -33,3 +33,5 @@
 
 <a href="https://thedevtoolslist.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://thedevtoolslist.com/badge/product-launch-film-service.svg" alt="Featured on TheDevToolsList" width="182" height="46"></a>
 
+<a href="https://thedevtoolsindex.com/product/product-launch-film-service?ref=badge" rel="dofollow"><img src="https://thedevtoolsindex.com/badge/product-launch-film-service.svg" alt="Featured on TheDevToolsIndex" width="182" height="46"></a>
+
