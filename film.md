@@ -14,3 +14,4 @@
 <a href="https://www.aitoolzdir.com" target="_blank">AI Toolz Dir</a>
 
 <a href="https://showmebest.ai">ShowMeBestAI</a>
+<a href="https://ai-findr.com/">AI Findr Tools Directory</a>
